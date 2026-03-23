@@ -26,6 +26,15 @@ K8sGPT supports a variety of AI/LLM providers (backends). Some providers have a 
 
 ### Amazon Bedrock
 - **Supported Models:**
+  - anthropic.claude-opus-4-6-v1
+  - us.anthropic.claude-opus-4-6-v1
+  - eu.anthropic.claude-opus-4-6-v1
+  - jp.anthropic.claude-opus-4-6-v1
+  - apac.anthropic.claude-opus-4-6-v1
+  - anthropic.claude-sonnet-4-6
+  - us.anthropic.claude-sonnet-4-6
+  - eu.anthropic.claude-sonnet-4-6
+  - jp.anthropic.claude-sonnet-4-6
   - anthropic.claude-sonnet-4-20250514-v1:0
   - us.anthropic.claude-sonnet-4-20250514-v1:0
   - eu.anthropic.claude-sonnet-4-20250514-v1:0
